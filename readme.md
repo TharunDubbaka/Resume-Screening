@@ -104,5 +104,5 @@ This project demonstrates:
 
 ## Status
 
-✅ Completed baseline model
-🚧 Working on UI + deployment
+- Completed baseline model
+-  Working on UI + deployment

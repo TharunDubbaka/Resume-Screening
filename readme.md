@@ -87,7 +87,7 @@ Resume-Screening/
 
 ##  Author
 
-Built by [Your Name]
+Built by Tharun Dubbaka
 
 ---
 
